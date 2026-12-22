@@ -1,5 +1,4 @@
-![Lingua Loop](banner.png)
-
+![Lingua Loop](Banner%20Lingua%20Loop.webp)
 # Lingua Loop — Watch. Learn. Repeat.
 
 Aprenda idiomas assistindo aos vídeos que você já ama no YouTube.
