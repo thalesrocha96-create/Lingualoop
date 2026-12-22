@@ -1,3 +1,4 @@
+![Lingua Loop](banner.png)
 
 # Lingua Loop — Watch. Learn. Repeat.
 
