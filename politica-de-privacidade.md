@@ -1,5 +1,5 @@
 Política de Privacidade — Lingua Loop
-Última atualização: 23 de dezembro de 2026.
+Última atualização: 25 de dezembro de 2026.
 O Lingua Loop é um aplicativo de estudo de idiomas com vídeos, desenvolvido e operado no Brasil. Esta política explica quais dados coletamos, por quê, com quem compartilhamos e quais são seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD).
 Dados que coletamos
 Conta: nome, e-mail e senha. A senha é armazenada de forma criptografada pelo Firebase Authentication; nós não temos acesso a ela. Base legal: execução do serviço.
@@ -23,3 +23,7 @@ Segurança
 Usamos conexões criptografadas (TLS) e os mecanismos de segurança do Google Firebase. Em caso de incidente de segurança relevante, comunicaremos os usuários afetados pelos canais disponíveis.
 Contato
 Responsável e canal de privacidade: Lingualoop5@gmail.com
+
+## Conta e backup na nuvem
+
+Você pode entrar com e-mail e senha ou com "Continuar com Google" (recebemos seu nome e e-mail do Google). Seu vocabulário e progresso ficam salvos na nuvem (Google Firebase) ligados à sua conta, para você não perder nada ao trocar de aparelho. A chave de API do Gemini que você configurar fica somente no seu aparelho e nunca é enviada para nossos servidores.
