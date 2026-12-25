@@ -4,6 +4,7 @@
   "link": "",
   "mensagens": [
     { "titulo": "Bem-vindo ao Lingua Loop!", "texto": "Marque as palavras que você já sabe e salve expressões para praticar." },
-    {"id": "natal-2026", "titulo": "Feliz Natal! 🎄", "texto": "Obrigado por fazer parte do Lingua Loop! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛", "data": "2026-12-25"}
+    {"id": "natal-2026", "titulo": "Feliz Natal! 🎄", "texto": "Obrigado por fazer parte do Lingua Loop! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛", "data": "2026-12-25"},
+    {"id":"teste-cartao-2026-12-25","titulo":"Novidade no Lingua Loop! 🎉","texto":"Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛","data":"2026-12-25"}
   ]
 }
